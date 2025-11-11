@@ -1,0 +1,73 @@
+<html lang="en">
+    <head>
+        <title>Search</title>
+        <link rel="stylesheet" href="/stylesheet/style.css">
+        <style>
+            .navbar > ul > li{
+                color: orange;
+                text-decoration: none;
+                text-decoration-color: none;
+                float: right;
+                margin-right: 10px;
+                list-style: none;
+            }
+
+            .form {
+                align-items: center;
+                width: 100%;
+                padding-top: 300px;
+                justify-content: center;
+                display: flex;
+            }
+            .input{
+                width: 400px;
+            }
+           
+            .parallel{
+                display: inline-block
+            }
+            .container{
+                width: 75%;
+                margin: 0 auto;
+            }
+            .textarea{
+                width: 75%;
+            }
+          
+        </style>
+    </head>
+    <body>
+
+    <nav class="navbar" id="navbar">
+        <ul>
+            <li><a href="index.html">Google</a></li>
+            
+        </ul>
+       </nav>
+       <div class="container">
+        <h2>Znajdz strony zawierajace...</h2>
+
+        <p></p>
+        <form action="https://www.google.com/advanced_search" id="form" class="form">
+            <div class="row">
+           <p class="parallel">Hello this is:</p>
+            <input type="text" name="q" id="input" class="input">
+                <div class="row">
+            <p class="parallel">Hello this is:</p>    
+            <input type="text" name="q" id="input" class="input">
+                    <div class="row">
+            <p class="parallel">Find pages with:</p>
+            <input type="text" name="q" id="input" class="input">
+            <div class="row">
+            <input type="submit" value="Google Search" id="search" class="search">
+            <a href="https://doodles.google.com" id="lucky" class="lucky"><button>I am feeling lucky</button></a>
+                
+        </form>
+        </div>
+    </div>
+</div>
+</div>
+</div>
+
+    </body>
+</html>
